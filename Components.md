@@ -25,7 +25,7 @@
 | RS485         | TTL to RS485                        | [AliExpress](https://s.click.aliexpress.com/e/_9j5SiB)          |
 | Meter         | Tomzn DDS238                        | [AliExpress](https://s.click.aliexpress.com/e/_AfsKqr)          |
 | Meter         | Eastron SDM120                      | [AliExpress](https://es.aliexpress.com/item/32503313371.html)   |
-| Meter         | Eastron SDM230                      | [AliExpress](https://es.aliexpress.com/item/1000001979157.html) |
+| Meter         | Eastron SDM230                      | [AliExpress](https://es.aliexpress.com/item/32698830575.html)   |
 
 ## Notes
 - To choose the **Amps** of the fuse, follow the formula `I = P / V` and choose the **Amps** commercial slightly
