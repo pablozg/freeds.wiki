@@ -12,7 +12,7 @@
 | Resistor      | Metal Film Resistor - 1/4W - 1%     | [AliExpress](https://s.click.aliexpress.com/e/_AXTGsX)          |
 | Fuse holder   | Fuse holder 5x20mm                  | [AliExpress](https://es.aliexpress.com/item/32882043385.html)   |
 | Fuse holder   | Fuse holder 5x20mm                  | [AliExpress](https://s.click.aliexpress.com/e/_Alt7br)          |
-| Fuse          | Tube Fuse - 5x20mm                  | [AliExpress](https://s.click.aliexpress.com/e/_AoKdOF)          |
+| Fuse          | Tube Fuse - 5x20mm                  | [AliExpress](https://s.click.aliexpress.com/e/_9jVP9f)          |
 | AC Connector  | KF1000-4P - 300V 25A                | [AliExpress](https://es.aliexpress.com/item/4000012925344.html) |
 | IC socket     | IC DIP de 6 pines                   | [AliExpress](https://s.click.aliexpress.com/e/_9I9bBP)          |
 | Optocoupler   | MOC3041                             | [AliExpress](https://s.click.aliexpress.com/e/_9i3IbV)          |
