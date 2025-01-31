@@ -24,6 +24,12 @@ some solar inverters ([Hardware Compatibility]), which gives even more versatili
 - **Scalable**: several managers can be used in the same installation by having **master** to
   **slave** modes available.
 
+
+**Donate**
+
+[![](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate/?hosted_button_id=P2KUJFDMRSGTY)
+
+
 | [Source Code] | [Releases] | [Telegram Group] |
 | :-----------: | :--------: | :--------------: |
 
